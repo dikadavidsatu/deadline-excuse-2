@@ -1,0 +1,1 @@
+{"description":"The funniest deadline excuse, in one line: a laptop stuck 'almost done restarting' since 11:59.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"deadline-excuse-2","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
